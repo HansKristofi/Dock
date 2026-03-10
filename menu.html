@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu – DOCK Oradea</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body class="page-menu">
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">DOCK</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">About Us</a></li>
+      <li><a href="menu.html" class="active">Menu</a></li>
+      <li><a href="index.html#reservations" class="nav-cta">Reservations</a></li>
+    </ul>
+  </nav>
+
+  <!-- MENU HERO -->
+  <section class="menu-hero">
+    <div class="menu-hero-bg">
+      <img src="place5.jpeg" alt="DOCK Menu" />
+      <div class="menu-hero-overlay"></div>
+    </div>
+    <div class="menu-hero-content">
+      <p class="hero-eyebrow">DOCK Oradea</p>
+      <h1>Our Menu</h1>
+      <p>Honest flavors. Carefully prepared. Made with love.</p>
+    </div>
+  </section>
+
+  <!-- MENU TABS -->
+  <section class="menu-section">
+    <div class="menu-tabs">
+      <button class="menu-tab active" data-menu="food">
+        <span>🍽</span> Food
+      </button>
+      <button class="menu-tab" data-menu="drinks">
+        <span>🍹</span> Drinks
+      </button>
+      <button class="menu-tab" data-menu="wines">
+        <span>🍷</span> Wines
+      </button>
+    </div>
+
+    <!-- ======================== FOOD MENU ======================== -->
+    <div class="menu-panel active" id="menu-food">
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Supe <em>(Soups)</em></span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item">
+            <div class="item-info">
+              <h4>Supa Zilei <span class="item-tag">Vegan</span></h4>
+              <p>Cream soup, vegan, served with toasted focaccia. Ask your waiter for today's soup.</p>
+            </div>
+            <span class="item-price">27 RON</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info"><h4>Supă de Fazan</h4><p>Pheasant soup.</p></div>
+            <span class="item-price">29 RON</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info"><h4>Gulaș de Bizon</h4><p>Served with green chili pepper, sour cream and house sourdough bread.</p></div>
+            <span class="item-price">34 RON</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info"><h4>Chef's Choice – "Ciorba"</h4><p>Daily traditional-style soup, served with all the trimmings. Ask your waiter.</p></div>
+            <span class="item-price">32 RON</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Starters</span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item">
+            <div class="item-info"><h4>Burrata &amp; Homemade Focaccia</h4></div>
+            <span class="item-price">41 RON</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info"><h4>Beef Tartar</h4></div>
+            <span class="item-price">77 RON</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info"><h4>Focaccia Bruschetta Mix</h4></div>
+            <span class="item-price">37 RON</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info"><h4>Creveți Popcorn</h4><p>Panko shrimp with garlic sauce.</p></div>
+            <span class="item-price">36 RON</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info"><h4>Arancini</h4><p>Italian rice balls with mushrooms and saffron sauce.</p></div>
+            <span class="item-price">38 RON</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info"><h4>Pate de Casă</h4><p>House-made pâté.</p></div>
+            <span class="item-price">29 RON</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Antipasto</span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item">
+            <div class="item-info"><h4>Bread and Butter</h4><p>Sourdough focaccia with roasted garlic and parsley butter.</p></div>
+            <span class="item-price">16 RON</span>
+          </div>
+          <div class="menu-item">
+            <div class="item-info"><h4>Marinated Olives</h4><p>Stuffed with peppers, parsley and olive oil. Served with focaccia.</p></div>
+            <span class="item-price">17 RON</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Charcuterie Sharing Boards</span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Platou de Brânzeturi</h4><p>Cheese board.</p></div><span class="item-price">65 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Platou Mixt</h4><p>Mixed charcuterie board.</p></div><span class="item-price">69 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Platou Salami</h4><p>Salami board.</p></div><span class="item-price">71 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Salate <em>(Salads)</em></span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Salată Caesar Piept de Curcan</h4></div><span class="item-price">42 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Salată Caesar Creveți</h4></div><span class="item-price">47 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Salată Vegană</h4></div><span class="item-price">36 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Salată cu Halloumi în Panko</h4></div><span class="item-price">47 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Salată Grecească</h4></div><span class="item-price">39 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Hummus și Tabuleh</h4></div><span class="item-price">39 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Burgers &amp; Tacos</span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Crispy Burger</h4></div><span class="item-price">39 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Beef Burger</h4></div><span class="item-price">49 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Dock Burger</h4></div><span class="item-price">53 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Tacos de Vită</h4></div><span class="item-price">49 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Tacos cu Caracatiță</h4></div><span class="item-price">57 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Fel Principal <em>(Mains)</em></span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-note">Served with a side dish and sauces.</div>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Turkey Palermo</h4><p>Served with truffle oil mashed potatoes.</p></div><span class="item-price">48 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Coaste de Porc</h4><p>Served with coleslaw made with house-made mayo from Bihor bio eggs.</p></div><span class="item-price">63 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Rată la Orange</h4></div><span class="item-price">64 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Bison Mici &amp; Cartofi Prăjiți</h4><p>Bison &amp; pork mici from Salonta, house fries, Dijon mustard cream, microgreens.</p></div><span class="item-price">39 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Tornedo Rossini</h4></div><span class="item-price">173 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Obrăjori de Porc</h4></div><span class="item-price">67 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Cotlete de Berbecuț</h4></div><span class="item-price">127 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Steak de Conopidă</h4></div><span class="item-price">37 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Tagliata de Vită &amp; Tabuleh</h4></div><span class="item-price">119 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Somon cu Piure de Țelină cu Vanilie</h4></div><span class="item-price">69 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">De pe Grill</span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-note">Served without sides — choose your garnish separately.</div>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Antricot de Vită</h4><p>300g raw weight.</p></div><span class="item-price">179 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>T-Bone de Vită</h4><p>400g raw weight.</p></div><span class="item-price">169 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Mușchi de Vită</h4><p>300g raw weight.</p></div><span class="item-price">187 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Frigărui de Porc</h4></div><span class="item-price">46 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Pește &amp; Fructe de Mare</span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Cod Negru cu Fasole Verde și Roșii</h4></div><span class="item-price">64 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Biban la Gril cu Mămăliguță Prăjită</h4></div><span class="item-price">61 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Creveți cu Usturoi &amp; Focaccia</h4></div><span class="item-price">58 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Tentacule de Caracatiță la Grill</h4><p>With spicy chilli sauce.</p></div><span class="item-price">119 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Caracatiță</h4></div><span class="item-price">77 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Fritto Misto</h4></div><span class="item-price">73 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Creveți "Gigant" la Grill</h4></div><span class="item-price">109 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Fish &amp; Chips</h4></div><span class="item-price">59 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Calamari Fritti</h4></div><span class="item-price">47 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Paste &amp; Risotto</span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-note">Ingredients imported directly from Italy.</div>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Tagliatelle cu Ragù de Bizon</h4></div><span class="item-price">44 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Spaghetti Carbonara</h4></div><span class="item-price">42 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Alioli e Olio Linguine</h4></div><span class="item-price">32 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Linguine cu Fructe de Mare</h4><p>Shrimp reduction, tomato &amp; basil sauce, vongole, black mussels, squid rings, octopus.</p></div><span class="item-price">67 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Tagliatelle cu Creveți și Dovlecel</h4></div><span class="item-price">57 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Penne Arrabiata</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Risotto cu Homar</h4></div><span class="item-price">73 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Risotto Milaneze <span class="item-tag">Vegan opt.</span></h4></div><span class="item-price">47 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Risotto cu Creveți și Hribi</h4></div><span class="item-price">57 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Pizza Napoletană</span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-note">Sourdough dough, slow-fermented. Neapolitan ingredients.</div>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Margherita</h4></div><span class="item-price">37 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Philadelphia</h4></div><span class="item-price">47 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>DOCK Special</h4></div><span class="item-price">49 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Acciughe e Carciofi</h4></div><span class="item-price">52 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Stagioni</h4><p>Tomato sauce, Fiori di latte, prosciutto cotto, mushrooms, artichokes, green olives.</p></div><span class="item-price">48 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Pizza cu Fistic, Mortadella și Burată</h4><p>Tomato sauce, fior di latte, burrata, mortadella, house pistachio cream.</p></div><span class="item-price">58 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Quattro Formaggi</h4></div><span class="item-price">47 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Fructe de Mare</h4><p>Shrimp reduction, tomato sauce, Fiori di latte, seafood, lime.</p></div><span class="item-price">59 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Diavola</h4></div><span class="item-price">45 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Tartuffata</h4></div><span class="item-price">53 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Junior</h4></div><span class="item-price">42 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Garnituri <em>(Sides)</em></span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Cartofi Prăjiți de Casă</h4></div><span class="item-price">19 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Cartofi Noi "Parisieni"</h4></div><span class="item-price">21 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Cartofi Dulci Prăjiți</h4></div><span class="item-price">21 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Legume la Grătar</h4></div><span class="item-price">23 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Orez cu Unt și Parmezan</h4></div><span class="item-price">23 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Legume Tempura</h4></div><span class="item-price">25 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Piure de Cartofi</h4></div><span class="item-price">19 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Piure de Cartofi cu Trufe</h4></div><span class="item-price">23 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Fasole Sautee</h4></div><span class="item-price">23 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Sparanghel Sautee</h4></div><span class="item-price">27 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Mix de Salate</h4></div><span class="item-price">16 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Tabuleh</h4></div><span class="item-price">19 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Salată Coleslaw de Casă</h4></div><span class="item-price">14 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Salată de Sezon</h4></div><span class="item-price">16 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Castraveți Murați</h4></div><span class="item-price">14 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Sosuri <em>(Sauces)</em></span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-note">40–50g per serving.</div>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Sos Roze</h4></div><span class="item-price">6 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Sos de Usturoi</h4></div><span class="item-price">6 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Sos de Lămâie</h4></div><span class="item-price">6 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Sos de Piper Verde</h4></div><span class="item-price">8 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Sos Chimichuri</h4></div><span class="item-price">8 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Maioneză de Casă</h4></div><span class="item-price">6 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Sos de Roșii</h4></div><span class="item-price">6 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Sos de Muștar Dijon</h4></div><span class="item-price">6 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Tabasco</h4></div><span class="item-price">6 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Deserturi <em>(Desserts)</em></span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Signature Tiramisu</h4><p>Mascarpone cream, house ladyfingers soaked in specialty coffee, bourbon vanilla &amp; coffee sauce.</p></div><span class="item-price">33 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Mousse Delight</h4><p>Belgian chocolate mousse, vanilla mousse, bourbon in mango sauce.</p></div><span class="item-price">35 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Varga Béles</h4><p>Traditional Hungarian dessert with noodles &amp; cheese in fine pastry sheets, served in vanilla sauce.</p></div><span class="item-price">31 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Lemon Sorbet</h4><p>Traditional Italian dessert.</p></div><span class="item-price">39 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Hazelnut Panna Cotta</h4><p>With hazelnut cream and chocolate.</p></div><span class="item-price">31 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Signature Pavlova</h4></div><span class="item-price">34 RON</span></div>
+        </div>
+      </div>
+
+    </div><!-- /menu-food -->
+
+    <!-- ======================== DRINKS MENU ======================== -->
+    <div class="menu-panel" id="menu-drinks">
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Signature Cocktails <em>100–150ml</em></span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Angel Wings</h4></div><span class="item-price">43 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Sand Dance</h4></div><span class="item-price">43 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Le Cinema</h4></div><span class="item-price">43 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>The Promise</h4></div><span class="item-price">43 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Japanese Ceremony</h4></div><span class="item-price">43 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>French Fizz</h4></div><span class="item-price">43 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Rolling In Love</h4></div><span class="item-price">43 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Aperitif Cocktails</span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Aperol Spritz</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Campari Soda / Tonic</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Hugo</h4></div><span class="item-price">34 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Classics <em>100–150ml</em></span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Clover Club</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Daiquiri</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Margarita</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Paloma</h4></div><span class="item-price">38 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Negroni</h4></div><span class="item-price">38 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Clear Mary – Bloody Mary</h4></div><span class="item-price">38 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Old-Fashion</h4></div><span class="item-price">34 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Mocktails <em>(Alcohol-Free)</em></span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Fluffy Crodino</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Hibiscus Lover</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Water-Melon</h4></div><span class="item-price">34 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Gin &amp; Tonic</span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Tanqueray No. Ten &amp; Tonic</h4></div><span class="item-price">42 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Tanqueray &amp; Soda</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Tanqueray Sevilla &amp; Tonic</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Tanqueray Royale &amp; Tonic</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Bulldog &amp; Tonic</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Gordon's Pink &amp; Tonic</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Roku &amp; Soda</h4></div><span class="item-price">38 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Monkey 47 &amp; Tonic</h4></div><span class="item-price">38 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Hendrick's &amp; Tonic</h4></div><span class="item-price">38 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Gin Mare &amp; Tonic</h4></div><span class="item-price">38 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Gin Red Bull Tropical / Pepene / Juneberry / Caise</h4></div><span class="item-price">38 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Whisky — Single Malt</span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="item-subheading">Highlands</div>
+          <div class="menu-item"><div class="item-info"><h4>Oban 14 yo</h4></div><span class="item-price">48 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Dalwhinnie 15 yo</h4></div><span class="item-price">48 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Dalmore Port Wood</h4></div><span class="item-price">48 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Glenmorangie Lasanta</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Glenlivet 12yo</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Glenlivet 18yo</h4></div><span class="item-price">68 RON</span></div>
+          <div class="item-subheading">Speyside</div>
+          <div class="menu-item"><div class="item-info"><h4>Singleton of Dufftown 12 yo</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Balvenie Double Wood</h4></div><span class="item-price">52 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Glenfiddich 15 yo</h4></div><span class="item-price">52 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Macallan 12 yo Double Cask</h4></div><span class="item-price">56 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Macallan 15 yo Double Cask</h4></div><span class="item-price">86 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Macallan Harmony Amber Meadow</h4></div><span class="item-price">92 RON</span></div>
+          <div class="item-subheading">Islay</div>
+          <div class="menu-item"><div class="item-info"><h4>Lagavulin 16 yo</h4></div><span class="item-price">68 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Caol Ila 12 yo</h4></div><span class="item-price">43 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Laphroaig 10 yo</h4></div><span class="item-price">42 RON</span></div>
+          <div class="item-subheading">Island</div>
+          <div class="menu-item"><div class="item-info"><h4>Talisker 10 yo</h4></div><span class="item-price">42 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Whisky — Blended &amp; World</span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="item-subheading">Blended Scotch</div>
+          <div class="menu-item"><div class="item-info"><h4>Johnnie Walker Black Ruby</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Johnnie Walker Black Label</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Johnnie Walker Gold Label</h4></div><span class="item-price">42 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Johnnie Walker Blue Label</h4></div><span class="item-price">146 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Chivas 18 ani</h4></div><span class="item-price">44 RON</span></div>
+          <div class="item-subheading">Irish</div>
+          <div class="menu-item"><div class="item-info"><h4>Roe &amp; Co</h4></div><span class="item-price">34 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Bushmills Black Bush</h4></div><span class="item-price">28 RON</span></div>
+          <div class="item-subheading">American</div>
+          <div class="menu-item"><div class="item-info"><h4>Bulleit Bourbon</h4></div><span class="item-price">32 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Bulleit Rye</h4></div><span class="item-price">36 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Wild Turkey</h4></div><span class="item-price">28 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Jack Daniel's No 7</h4></div><span class="item-price">28 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Jack Daniel's Single Barrel</h4></div><span class="item-price">38 RON</span></div>
+          <div class="item-subheading">Japanese</div>
+          <div class="menu-item"><div class="item-info"><h4>Nikka Coffey Malt</h4></div><span class="item-price">42 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Nikka Taketsuru Pure Malt</h4></div><span class="item-price">46 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Hibiki Harmony</h4></div><span class="item-price">78 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Yamazaki 12yo</h4></div><span class="item-price">162 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Spirits</span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="item-subheading">Cognac</div>
+          <div class="menu-item"><div class="item-info"><h4>Bisquit &amp; Dubouche</h4></div><span class="item-price">44 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Courvoisier VS / VSOP / XO</h4></div><span class="item-price">32–78 RON</span></div>
+          <div class="item-subheading">Armagnac</div>
+          <div class="menu-item"><div class="item-info"><h4>Endless 2000 XX Century</h4></div><span class="item-price">48 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Baron Gaston Legrand 1990</h4></div><span class="item-price">54 RON</span></div>
+          <div class="item-subheading">Brandy / Pălincă / Grappa</div>
+          <div class="menu-item"><div class="item-info"><h4>Hodazian Pălincă</h4></div><span class="item-price">18 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Zetea</h4></div><span class="item-price">32 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Grappa Mionetto</h4></div><span class="item-price">24 RON</span></div>
+          <div class="item-subheading">Vodka</div>
+          <div class="menu-item"><div class="item-info"><h4>Ketel One</h4></div><span class="item-price">28 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Grey Goose</h4></div><span class="item-price">38 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Belvedere</h4></div><span class="item-price">38 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Ciroc</h4></div><span class="item-price">38 RON</span></div>
+          <div class="item-subheading">Tequila &amp; Mezcal</div>
+          <div class="menu-item"><div class="item-info"><h4>Don Julio Blanco</h4></div><span class="item-price">42 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Don Julio Reposado</h4></div><span class="item-price">46 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Don Julio 1942</h4></div><span class="item-price">120 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Montelobos Espadin</h4></div><span class="item-price">38 RON</span></div>
+          <div class="item-subheading">Rom (Rum)</div>
+          <div class="menu-item"><div class="item-info"><h4>Don Papa Baroko / Masskara</h4></div><span class="item-price">29–32 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Zacapa Solera</h4></div><span class="item-price">42 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Zacapa Centenario XO</h4></div><span class="item-price">96 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Diplomatico Reserva Exclusiva</h4></div><span class="item-price">32 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Beer</span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="item-subheading">Draft</div>
+          <div class="menu-item"><div class="item-info"><h4>Peroni Nastro Azzuro</h4></div><span class="item-price">16 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Kozel</h4></div><span class="item-price">16 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Azuga Weizen</h4></div><span class="item-price">22 RON</span></div>
+          <div class="item-subheading">Bottle</div>
+          <div class="menu-item"><div class="item-info"><h4>Peroni Capri</h4></div><span class="item-price">18 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Pilsner Urquell</h4></div><span class="item-price">18 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Asahi</h4></div><span class="item-price">19 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Azuga Nepasteurizată</h4></div><span class="item-price">19 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Kozel Premium</h4></div><span class="item-price">14 RON</span></div>
+          <div class="item-subheading">Specialty &amp; Non-Alcoholic</div>
+          <div class="menu-item"><div class="item-info"><h4>Ursus Nefiltrată</h4></div><span class="item-price">18 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Ursus Black</h4></div><span class="item-price">16 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Peroni 0% (Non-Alc)</h4></div><span class="item-price">16 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Ursus Cooler Lămâie / Grapefruit / Cireșe</h4></div><span class="item-price">14 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Soft Drinks &amp; Water</span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Acqua Panna / San Pellegrino</h4><p>Still or sparkling, small or large.</p></div><span class="item-price">16–28 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Izvorul Alb / Dorna</h4><p>Still or sparkling, small or large.</p></div><span class="item-price">12–22 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Coca Cola / Zero / Fanta / Sprite</h4></div><span class="item-price">14 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Schweppes Tonic / Bitter Lemon / Mădarine / Pink</h4></div><span class="item-price">14 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Red Bull (original / sugar-free / flavoured)</h4></div><span class="item-price">16 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Fresh &amp; Lemonades</span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Limonadă Clasică</h4></div><span class="item-price">23 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Limonadă de Căpșuni și Busuioc</h4></div><span class="item-price">27 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Limonadă de Castravete și Floare de Soc</h4></div><span class="item-price">27 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Fresh Portocale / Grapefruit Roz</h4></div><span class="item-price">18 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Fresh Ananas 100%</h4></div><span class="item-price">23 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Fresh Măr Granny Smith</h4></div><span class="item-price">21 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Fresh Pepene Roșu 100%</h4></div><span class="item-price">21 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Coffee &amp; Tea</span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-note">Locally roasted. Perfectly prepared.</div>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Espresso</h4></div><span class="item-price">10 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Espresso Decaf</h4></div><span class="item-price">12 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Espresso Macchiato</h4></div><span class="item-price">12 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Espresso Dublu</h4></div><span class="item-price">14 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Americano</h4></div><span class="item-price">11 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Cappuccino</h4></div><span class="item-price">14 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Cortado</h4></div><span class="item-price">16 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Long Black</h4></div><span class="item-price">15 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Flat White</h4></div><span class="item-price">18 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Latte</h4></div><span class="item-price">18 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Latte Flavours</h4></div><span class="item-price">20 RON</span></div>
+          <div class="item-subheading">Ceai Cald – Dammann Selection</div>
+          <div class="menu-item"><div class="item-info"><h4>Earl Grey / Passion Framboise / Provence / Samba</h4></div><span class="item-price">18 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Green Bali / Green Jasmin / Mentă / Mușețel</h4></div><span class="item-price">18 RON</span></div>
+        </div>
+      </div>
+
+    </div><!-- /menu-drinks -->
+
+    <!-- ======================== WINE MENU ======================== -->
+    <div class="menu-panel" id="menu-wines">
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Șampanie <em>(Champagne)</em></span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Veuve Clicquot Brut</h4><p>The iconic Yellow Label. Freshness, intensity and richness in balance.</p></div><span class="item-price">650 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>La Cuvée Brut, Laurent Perrier</h4><p>Predominantly Chardonnay, aged 4 years. Citrus and white flower aromas.</p></div><span class="item-price">650 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Cuvée Rosé, Laurent Perrier</h4><p>100% Pinot Noir. Raspberry colour, fresh red fruit bouquet.</p></div><span class="item-price">950 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Vin Spumant <em>(Sparkling Wine)</em></span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Grande Vento Millesimato Prosecco Superiore</h4><p>Pale gold, fine bubbles, floral and fruity aromas.</p></div><span class="item-price">188 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Vigne Matte Prosecco Superiore</h4><p>Conegliano Valdobbiadene. Floral and fruity, Martinotti method.</p></div><span class="item-price">188 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Mionetto Cartizze DOCG Dry – Luxury</h4><p>Prestigious Prosecco from exclusive Cartizze zone. Citrus, pear, caramelized almonds.</p></div><span class="item-price">188 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Mionetto Valdobbiadene DOCG Extra Dry – Luxury</h4><p>Elegant floral, fruity and mineral notes with vibrant bubbles.</p></div><span class="item-price">168 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Cinzano Spumante Doux Asti</h4><p>Sweet Italian white, notes of apple and candied fruit.</p></div><span class="item-price">168 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Muse Stars Rosé (Spumant)</h4><p>Refined Brut rosé, traditional method, silky texture.</p></div><span class="item-price">160 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Cuvée de Purcari White</h4><p>Chardonnay, Pinot Blanc &amp; Pinot Noir. Aged 9 months, creamy and elegant.</p></div><span class="item-price">180 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Silvania Blanc de Blancs Brut</h4><p>From Crișana. Crisp and refined with fine bubbles.</p></div><span class="item-price">196 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Bellavista Franciacorta Gran Cuvée Brut</h4><p>Prestigious traditional-method Franciacorta. Floral, citrus, elegant.</p></div><span class="item-price">346 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Vin Alb <em>(White Wine)</em></span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Hodazian Alb</h4></div><span class="item-price">88 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>IMPLICIT Sauvignon Blanc 2023, Recaș</h4><p>Fresh and aromatic with tropical and herbal notes.</p></div><span class="item-price">114 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>IMPLICIT Pinot Grigio 2023, Recaș</h4><p>Citrus and green apple notes.</p></div><span class="item-price">114 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Cuvée Antonia LILIAC</h4><p>Fresh dry blend from Transylvania. Tropical and orchard fruits.</p></div><span class="item-price">114 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Aragosta Vermentino, Sardinia</h4><p>Crisp and fresh. Delicate floral and fruity notes.</p></div><span class="item-price">114 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Villa Antinori Bianco Toscana IGT 2024</h4><p>Fresh and elegant. Citrus, floral and mineral notes.</p></div><span class="item-price">124 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Iacob Alb – Sauvignon Blanc &amp; Fetească Albă</h4><p>Floral and citrus aromas. Dealu Mare.</p></div><span class="item-price">124 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Crâmpoșie Selecționată, Avincis, Drăgășani</h4><p>Bright yellow, fresh pear and green apple bouquet.</p></div><span class="item-price">124 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Fetească Albă, Iordache – 1000 de Chipuri</h4><p>Honey, acacia flowers, citrus and ripe apricots.</p></div><span class="item-price">124 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Sole Sauvignon Blanc, Recaș</h4><p>Dry, supple, balanced. Vivid acidity.</p></div><span class="item-price">142 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Chardonnay Sole, Recaș</h4><p>Barrel-aged. Intense fruity aromas, long finish.</p></div><span class="item-price">142 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Muse White 2023, Cramele Recaș</h4><p>Fetească Regală &amp; Muscat Ottonel. Semi-dry, floral and fresh.</p></div><span class="item-price">142 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Nocturne Pinot Grigio, Purcari, Moldova</h4><p>Green apple and ripe pear aromas.</p></div><span class="item-price">129 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Traminer, Purcari 1827, Moldova</h4><p>Jasmine and late rose aromas.</p></div><span class="item-price">129 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Viorica Nocturne, Purcari, Moldova</h4><p>Floral and muscat aromas.</p></div><span class="item-price">129 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Castel Firmian Pinot Grigio, Trentino</h4><p>Crisp and elegant. Subtle aromatic depth.</p></div><span class="item-price">112 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Greco di Tufo DOCG, Campania</h4><p>Structured and mineral. Citrus, peach and tropical fruit.</p></div><span class="item-price">164 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Anima Chardonnay</h4><p>Rich and creamy. Tropical fruits, mineral and nutty palate.</p></div><span class="item-price">162 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Sauvignon Blanc Summerhouse</h4><p>Coastal, refreshing. Tropical and citrus notes.</p></div><span class="item-price">156 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Sur Mer Cuvée Alb, Murfatlar</h4><p>Dry blend. Exotic aromas, saline minerality.</p></div><span class="item-price">138 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Imperfect Alb, Murfatlar</h4><p>Exotic aromas, elegant minerality, fruity citrus finish.</p></div><span class="item-price">194 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Solo Quinta Alb 2023, Recaș</h4><p>Dry blend with Traminer Roz. Exotic fruits, vanilla and roasted almonds.</p></div><span class="item-price">198 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Chablis Domaine Christophe Moreau</h4><p>Classic bright acidity, minerality, lemon and grapefruit.</p></div><span class="item-price">264 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>La Stejari Chardonnay 2020, Recaș</h4><p>Distinguished. Harmonious oak and alcohol integration.</p></div><span class="item-price">384 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Chateau Purcari Academia Viorica</h4><p>Orange wine from Moldova. Floral and stone fruit. Sea breeze minerality.</p></div><span class="item-price">390 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Vin Roze <em>(Rosé Wine)</em></span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Hodazian Rose</h4></div><span class="item-price">88 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>IMPLICIT Roze 2023, Recaș</h4><p>Red fruit and floral notes. Refreshing.</p></div><span class="item-price">114 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>KARAKTER Rosé</h4><p>Pinot Noir, Pinot Grigio &amp; Syrah. Fresh berries, creamy finish.</p></div><span class="item-price">114 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Rose, Liliac, Lechința</h4><p>Elegant pale Pinot Noir rosé. Delicate berry aromas.</p></div><span class="item-price">114 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Arrogance Rozé Demidulce – DFR</h4><p>Merlot &amp; Pinot Noir. Semi-dry. Red fruits and peach finish.</p></div><span class="item-price">114 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Rosé Sand Tropez, Provence</h4><p>Pale, citrus and red fruits. Perfect summer aperitif.</p></div><span class="item-price">114 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Nocturne Rosé, Purcari, Moldova</h4><p>Cab. Sauvignon, Merlot &amp; Rară Neagră. Apricot, currant, long berry finish.</p></div><span class="item-price">124 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Cuvée Sissi 2023</h4><p>100% Pinot Noir. Floral and citrusy. Light and refreshing.</p></div><span class="item-price">138 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Roze Sur Mer, Murfatlar</h4><p>Bright fruit and floral blend. Refreshing acidity.</p></div><span class="item-price">138 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Muse Day 2023, Recaș</h4><p>Dry, fruity, refreshing. Candied fruit finish.</p></div><span class="item-price">142 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Muse Night 2023, Recaș</h4><p>Semi-dry. Tropical fruits. Vibrant acidity.</p></div><span class="item-price">142 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Solo Quinta Roze 2022, Recaș</h4><p>Five red grape varieties. Complex and structured.</p></div><span class="item-price">198 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Imperfect Roze, Murfatlar</h4><p>Floral, citrus, red berries, mineralité.</p></div><span class="item-price">194 RON</span></div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <button class="category-toggle">
+          <span class="cat-name">Vin Roșu <em>(Red Wine)</em></span>
+          <span class="cat-icon">+</span>
+        </button>
+        <div class="category-items">
+          <div class="menu-item"><div class="item-info"><h4>Hodazian Roșu</h4></div><span class="item-price">88 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>IMPLICIT Merlot 2023, Recaș</h4><p>Velvety, ripe fruit and spice.</p></div><span class="item-price">114 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Fetească Neagră – 1000 de Chipuri</h4><p>Full-bodied. Dark fruit, spices, smooth tannins.</p></div><span class="item-price">114 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Arrogance Roșu – DFR (Fetească Neagră &amp; Merlot)</h4><p>Young and sophisticated. Dark fruit and oak spice.</p></div><span class="item-price">124 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Iacob Roșu (blended), Davino, Dealu Mare</h4><p>Structured. Candied fruit, oak and coffee.</p></div><span class="item-price">138 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Cab. Sauvignon &amp; Cab. Franc, 1000 de Chipuri</h4><p>Full-bodied blend. Rich aromas. Long finish.</p></div><span class="item-price">142 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Rară Neagră Nocturne, Purcari, Moldova</h4><p>Chocolate and plum. Velvety with an oak aftertaste.</p></div><span class="item-price">129 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Sur Mer Cuvée Roșu, Murfatlar</h4><p>Dark fruit, spiced notes, vibrant structure.</p></div><span class="item-price">158 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Pinot Noir Otarnița, Petro Vaselo</h4><p>Elegant. Floral, spiced and smoky structure.</p></div><span class="item-price">168 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Selene Fetească Neagră 2023, Recaș</h4><p>Full-bodied, barrel-aged. Velvety, fresh floral notes.</p></div><span class="item-price">168 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Selene Syrah, Recaș</h4><p>Pronounced body, velvety texture, unfiltered.</p></div><span class="item-price">168 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Villa Antinori Rosso</h4><p>Modern Tuscan blend. Dark fruit, spice, velvety tannins.</p></div><span class="item-price">168 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Le Volte dell'Ornellaia</h4><p>Lively Tuscan IGT. Red fruit, spice, fine tannins.</p></div><span class="item-price">168 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Negru de Drăgășani, Avincis</h4><p>Deep violet. Sour cherries, blueberries and spice.</p></div><span class="item-price">186 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Petro Vaselo Ovaș 2020</h4><p>Classic Bordeaux blend. Blackcurrant, blueberries and cherries.</p></div><span class="item-price">196 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Gitana Saperavi 2020, Moldova</h4><p>Intense ruby red. Complex red fruit and minerality.</p></div><span class="item-price">214 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Fetească Neagră 3 Fete Negre, Aurelia Vișinescu</h4><p>Ripe fruit, chocolate and vanilla. Oak complexity.</p></div><span class="item-price">262 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Cuvee Uberland 2021, Recaș</h4><p>Best Romanian red – London Wine Competition 2022.</p></div><span class="item-price">248 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Lupi Gitana, Moldova</h4><p>Cab. Sauvignon, Merlot &amp; Saperavi. Noble fruit aromas, balanced tannins.</p></div><span class="item-price">286 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Fetească Neagră Cuvée Guy de Poix, SERVE</h4><p>Over-ripe fruit, soulful. Dealu Mare.</p></div><span class="item-price">370 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Academia Rară Neagră – Purcari</h4><p>Cherries and plums, velvety tannins, aged in Italian amphoras.</p></div><span class="item-price">390 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>La Stejari Cab. Sauvignon 2018, Recaș</h4><p>12 months French oak, 18 months bottle aging.</p></div><span class="item-price">398 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Amarone della Valpolicella Classico</h4><p>Powerful yet elegant. Ripe cherries, cacao, spice.</p></div><span class="item-price">378 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Telegramă Châteauneuf-du-Pape</h4><p>Grenache-led, round and supple. Large oak barrel aged.</p></div><span class="item-price">392 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Guidalberto – Tenuta San Guido</h4><p>Bordeaux-style Tuscan. Cab. Sauvignon &amp; Merlot. Elegant and structured.</p></div><span class="item-price">384 RON</span></div>
+          <div class="menu-item"><div class="item-info"><h4>Brunello di Montalcino</h4><p>DOCG Sangiovese. 36 months in oak. Depth and energy.</p></div><span class="item-price">436 RON</span></div>
+        </div>
+      </div>
+
+    </div><!-- /menu-wines -->
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">DOCK</span>
+        <p>Life's Too Short For Boring Food.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="index.html#reservations">Reservations</a>
+      </div>
+      <div class="footer-contact">
+        <p>+40 772 125 125</p>
+        <p>contact@dockoradea.ro</p>
+        <p>str. Emilian Chitul, nr. 1, Oradea</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 DOCK Oradea. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
